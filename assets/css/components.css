@@ -470,6 +470,7 @@
 /* Action Buttons within Projects */
 .project-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
   align-items: center;
 }
