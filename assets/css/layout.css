@@ -190,6 +190,24 @@ footer {
   transform: translateY(-3px) scale(1.1);
 }
 
+.footer-email {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer-email a {
+  color: var(--primary-600);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer-email a:hover {
+  text-decoration: underline;
+}
+
 /* Container for the background */
 .background-animation {
   position: fixed;
