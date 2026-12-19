@@ -4,18 +4,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Projects by Michele Gentile (MiViGe): DeReK AI voice agent, PlantinoCare IoT system, the Sapienza Gladiators website and more open source work.">
+  <meta name="description" content="Projects by Michele Gentile (MiViGe): TweetPollBias (B.Sc. thesis on social media poll bias), DeReK AI voice agent, PlantinoCare IoT system and more open source work.">
   <title>Projects | MiViGe</title>
 
   <!-- Open Graph / Twitter Card -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Projects | MiViGe">
-  <meta property="og:description" content="DeReK AI voice agent, PlantinoCare IoT system, the Sapienza Gladiators website and more open source work.">
+  <meta property="og:description" content="TweetPollBias (B.Sc. thesis on social media poll bias), DeReK AI voice agent, PlantinoCare IoT system and more open source work.">
   <meta property="og:url" content="https://mivige.github.io/project.html">
   <meta property="og:image" content="https://mivige.github.io/assets/img/projects/derek_ai.webp">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Projects | MiViGe">
-  <meta name="twitter:description" content="DeReK AI voice agent, PlantinoCare IoT system, the Sapienza Gladiators website and more open source work.">
+  <meta name="twitter:description" content="TweetPollBias (B.Sc. thesis on social media poll bias), DeReK AI voice agent, PlantinoCare IoT system and more open source work.">
   <meta name="twitter:image" content="https://mivige.github.io/assets/img/projects/derek_ai.webp">
 
   <script>
@@ -67,10 +67,30 @@
       </div>
 
       <div class="projects-showcase-grid">
-        <!-- Featured Project 1 -->
+        <!-- Featured Project: B.Sc. thesis -->
         <div class="showcase-card">
           <div class="showcase-img">
-            <img src="/assets/img/projects/derek_ai.webp" alt="DeReK AI Interface Demo">
+            <img src="/assets/img/projects/tweetpollbias.svg" alt="Chart: error against the official 2020 US result drops from 27.7 to 4.3 percentage points after post-stratification">
+          </div>
+          <div class="showcase-content">
+            <h3>TweetPollBias - B.Sc. Thesis</h3>
+            <div class="tech-pills">
+              <span>Python</span>
+              <span>HuggingFace Transformers</span>
+              <span>spaCy</span>
+              <span>statsmodels</span>
+            </div>
+            <p>A configuration-driven NLP pipeline that extracts framing-bias markers from ~20,000 social media election polls, using spaCy NER, entity linking, zero-shot BART-MNLI classification and an LLM scorer. The markers feed a weighted GLM with post-stratification, cutting the error against the official 2020 US result from 27.7 to 4.3 percentage points.</p>
+            <div class="project-actions">
+              <a href="https://github.com/mivige/TweetPollBias" target="_blank" class="cta-button small-btn">View on GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Project 1 -->
+        <div class="showcase-card rev">
+          <div class="showcase-img">
+            <img src="/assets/img/projects/derek_ai.webp" alt="DeReK AI Interface Demo" loading="lazy">
           </div>
           <div class="showcase-content">
             <h3>DeReK - AI Voice Agent</h3>
@@ -88,7 +108,7 @@
         </div>
 
         <!-- Featured Project 2 -->
-        <div class="showcase-card rev">
+        <div class="showcase-card">
           <div class="showcase-img">
             <img src="/assets/img/projects/plantinocare.webp" alt="PlantinoCare Dashboard Demo" loading="lazy">
           </div>

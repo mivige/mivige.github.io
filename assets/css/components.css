@@ -655,19 +655,6 @@
 }
 
 /* Grouped skills */
-.skill-group {
-  margin-bottom: 1.75rem;
-}
-
-.skill-group h3 {
-  font-size: 0.95rem;
-  color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  text-align: center;
-  margin-bottom: 0.25rem;
-}
-
 /* Contact call-to-action band */
 .contact-band {
   text-align: center;

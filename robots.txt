@@ -15,4 +15,4 @@ Disallow: /node_modules/
 
 # Additional information
 # This website belongs to Michele Gentile (MiViGe)
-# Software Engineer Portfolio - https://mivige.github.io
+# Personal Portfolio - https://mivige.github.io
